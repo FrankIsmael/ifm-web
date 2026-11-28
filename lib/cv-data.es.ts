@@ -4,14 +4,14 @@ import type { CvData } from './cv-data';
 // Spanish content. Typed as CvData so a key missing here fails the build.
 export const cvDataEs: CvData = {
   ...shared,
-  tagline: 'Ingeniero full stack · Proyectos por contrato y tiempo completo',
+  tagline: 'Ingeniero full stack · Por proyecto o tiempo completo',
   location: 'México',
   meta: {
-    title: 'Ingeniero Full Stack · Por contrato y tiempo completo',
+    title: 'Ingeniero Full Stack · Por proyecto o tiempo completo',
     description:
       'Ingeniero full stack en México, disponible para proyectos por contrato y puestos de tiempo completo. React, Next.js, NestJS, PostgreSQL y AWS.',
     ogLocale: 'es_MX',
-    ogFooter: 'Por contrato y tiempo completo · Next.js · AWS',
+    ogFooter: 'Por proyecto o tiempo completo · Next.js · AWS',
   },
   ui: {
     skipLink: 'Saltar al contenido',
@@ -46,18 +46,18 @@ export const cvDataEs: CvData = {
       title: 'Dónde he trabajado.',
       readCv: 'Ver mi CV',
       glance: 'Experiencia en resumen',
-      current: 'Actualmente aquí',
+      current: 'Puesto actual',
       education: 'Educación',
       certifications: 'Certificaciones',
-      issued: 'emitida en',
+      issued: 'obtenida en',
     },
     projects: {
-      label: 'Trabajo seleccionado',
+      label: 'Proyectos destacados',
       title: 'Proyectos en los que he trabajado.',
-      contribution: 'Mi contribución',
+      contribution: 'Mi aporte',
       visit: 'Visitar proyecto',
       privateNote: 'Producto privado de un cliente',
-      metrics: 'Mejoras medidas',
+      metrics: 'Resultados medidos',
     },
     contact: {
       label: '¿Qué sigue?',
@@ -82,13 +82,13 @@ export const cvDataEs: CvData = {
   headlineAccent: 'De la API a AWS.',
   availability: 'Disponible para proyectos por contrato y tiempo completo',
   subheadline:
-    'Desarrollo aplicaciones web en producción, APIs e infraestructura en AWS desde México, para proyectos por contrato y equipos de tiempo completo.',
+    'Desde México desarrollo aplicaciones web, APIs e infraestructura en AWS listas para producción, ya sea por proyecto o como parte de tu equipo de tiempo completo.',
   summary:
-    'Llevo productos en React, Next.js y NestJS a producción en AWS: búsqueda, pagos, mapas y la infraestructura que los mantiene funcionando. Entre mi trabajo reciente: reducir la búsqueda de un marketplace de 382 consultas a la base de datos a 12.',
+    'Llevo productos en React, Next.js y NestJS a producción en AWS: búsqueda, pagos, mapas y la infraestructura que los mantiene funcionando. Hace poco reduje de 382 a 12 las consultas a la base de datos que hacía la búsqueda de un marketplace.',
   aboutExtra:
-    'Mi camino empezó en la ingeniería mecatrónica en el IPN. Esa curiosidad por saber cómo funcionan las cosas sigue marcando mi forma de construir: entender el sistema completo, cuidar los detalles y hacer algo útil.',
+    'Mi camino empezó en la ingeniería mecatrónica en el IPN. Esa curiosidad por saber cómo funcionan las cosas sigue marcando mi forma de trabajar: entender el sistema completo, cuidar los detalles y crear algo que sea útil.',
   currentFocus:
-    'Últimamente exploro agentes de IA e incorporo flujos de trabajo asistidos por IA a mi desarrollo diario con Claude Code y Cursor.',
+    'Últimamente he estado explorando agentes de IA e integrando flujos de trabajo asistidos por IA en mi día a día con Claude Code y Cursor.',
   ctaHeadline: '¿Te interesa que',
   ctaAccent: 'trabajemos juntos?',
   ctaSubtext:
@@ -106,7 +106,7 @@ export const cvDataEs: CvData = {
     {
       title: 'Desarrollo de producto full stack',
       description:
-        'Experiencias públicas, de proveedores y de administración en Next.js y React: formularios, dashboards, mapas y carga de archivos multimedia.',
+        'Sitios públicos, portales para proveedores y paneles de administración en Next.js y React: formularios, dashboards, mapas y carga de archivos multimedia.',
     },
     {
       title: 'APIs y datos',
@@ -126,14 +126,14 @@ export const cvDataEs: CvData = {
     {
       title: 'Pagos',
       description:
-        'Compras con Stripe y flujos de contratación integrados en apps de Next.js con persistencia en PostgreSQL.',
+        'Cobros con Stripe y flujos de contratación integrados en apps de Next.js, con los datos guardados en PostgreSQL.',
     },
   ],
   engagements: [
     {
       title: 'Por contrato / freelance',
       points: [
-        'Trabajo de producto con alcance definido en Next.js, NestJS y PostgreSQL.',
+        'Desarrollo de producto con alcance definido en Next.js, NestJS y PostgreSQL.',
         'Configuración de AWS e infraestructura para apps que necesitan salir a producción.',
         'Optimización de rendimiento en búsqueda, mapas y flujos de pago.',
       ],
@@ -141,8 +141,8 @@ export const cvDataEs: CvData = {
     {
       title: 'Puestos de tiempo completo',
       points: [
-        'Puestos full stack, frontend o backend con equipos distribuidos.',
-        'Trabajo práctico desde el primer endpoint hasta el despliegue.',
+        'Puestos full stack, frontend o backend en equipos distribuidos.',
+        'Involucrado de principio a fin: del primer endpoint al despliegue.',
         'Remoto desde México, en inglés y español.',
       ],
     },
@@ -151,26 +151,26 @@ export const cvDataEs: CvData = {
     {
       title: 'Descubrir',
       description:
-        'Hablamos del producto, de los usuarios y de qué significa que esté terminado.',
+        'Hablamos del producto, de los usuarios y de qué significa darlo por terminado.',
     },
     {
       title: 'Definir',
       description:
-        'Propongo un alcance claro, el stack y cómo sabremos que quedó en producción.',
+        'Propongo un alcance claro, el stack y cómo sabremos que ya está en producción.',
     },
     {
       title: 'Construir',
       description:
-        'Implemento en la app, la API y la infraestructura, con avances que puedes seguir.',
+        'Desarrollo la app, la API y la infraestructura, con avances que puedes revisar en todo momento.',
     },
     {
       title: 'Lanzar',
       description:
-        'Desplegamos, medimos y dejamos el sistema en un estado que tu equipo puede seguir operando.',
+        'Desplegamos, medimos y dejamos el sistema listo para que tu equipo lo siga operando.',
     },
   ],
   trustSignals: [
-    { value: '6+', label: 'años en software' },
+    { value: '6+', label: 'años de experiencia en software' },
     { value: '3', label: 'empresas' },
     { value: '2', label: 'certificaciones de AWS' },
   ],
@@ -185,10 +185,10 @@ export const cvDataEs: CvData = {
       current: true,
       summary: 'Del primer endpoint de la API al despliegue en producción.',
       description: [
-        'Desarrollo funcionalidades en las experiencias públicas, de proveedores y de administración con Next.js, React y TypeScript, incluyendo formularios, dashboards, mapas y carga de archivos multimedia.',
+        'Desarrollo funcionalidades para sitios públicos, portales de proveedores y paneles de administración con Next.js, React y TypeScript, como formularios, dashboards, mapas y carga de archivos multimedia.',
         'Desarrollo APIs en NestJS con Prisma, autenticación, tareas programadas, y modelado y migraciones de bases de datos PostgreSQL.',
-        'Lideré la configuración de AWS y la administración continua de la infraestructura de Repose y Scene Hunters, mientras contribuía en todo el stack.',
-        'Reduje las consultas de búsqueda de Repose de 382 a 12 y el tamaño de la respuesta en cerca de 55% en benchmarks.',
+        'Lideré la configuración de AWS y la administración continua de la infraestructura de Repose y Scene Hunters, a la vez que participaba en todo el stack.',
+        'Reduje de 382 a 12 las consultas a la base de datos de la búsqueda de Repose, y el tamaño de la respuesta en casi un 55% en pruebas de rendimiento.',
       ],
       tech: ['Next.js', 'NestJS', 'PostgreSQL', 'AWS'],
     },
@@ -199,9 +199,9 @@ export const cvDataEs: CvData = {
       location: 'Ciudad de México',
       period: 'Sep 2019 — Ago 2021',
       current: false,
-      summary: 'Ayudar a las personas a seguir su entrega, paso a paso.',
+      summary: 'Ayudé a las personas a seguir sus envíos paso a paso.',
       description: [
-        'Desarrollé experiencias en React para rastreo de paquetes, confirmación de identidad, ayuda y actualización de direcciones.',
+        'Desarrollé en React las pantallas de rastreo de paquetes, verificación de identidad, ayuda y actualización de direcciones.',
         'Conecté queries y subscriptions de GraphQL con Apollo para mostrar el estado y la ubicación de las entregas casi en tiempo real.',
         'Desarrollé mapas interactivos y flujos de direcciones con Leaflet, además de componentes reutilizables y operaciones de GraphQL tipadas.',
       ],
@@ -214,9 +214,9 @@ export const cvDataEs: CvData = {
       location: 'Ciudad de México',
       period: 'Jun 2018 — Ene 2019',
       current: false,
-      summary: 'Una base en ingeniería backend y sistemas empresariales.',
+      summary: 'Mis bases en ingeniería backend y sistemas empresariales.',
       description: [
-        'Desarrollé servicios backend con Java y Spring Framework, contribuyendo a integraciones de sistemas empresariales y al desarrollo de servicios.',
+        'Desarrollé servicios backend con Java y Spring Framework y participé en la integración de sistemas empresariales.',
       ],
       tech: ['Java', 'Spring', 'SQL'],
     },
@@ -241,11 +241,11 @@ export const cvDataEs: CvData = {
       id: 'repose',
       name: 'Repose',
       tag: 'Full stack / Marketplace',
-      status: 'Trabajo para cliente',
+      status: 'Proyecto para cliente',
       description: 'Un marketplace de servicios funerarios.',
       detail:
         'Un marketplace de servicios funerarios con tres apps de Next.js para familias, proveedores y administradores, respaldadas por una API compartida en NestJS y una base de datos PostgreSQL.',
-      role: 'Ingeniero full stack · Lideré la configuración y administración de AWS',
+      role: 'Ingeniero full stack · Responsable de la configuración y administración de AWS',
       team: '5 ingenieros: 2 de backend, 2 de frontend y yo en todo el stack.',
       impact: [
         { value: '~55% menor', label: 'Tamaño de la respuesta de búsqueda' },
@@ -259,7 +259,7 @@ export const cvDataEs: CvData = {
         'Trabajé en las tres apps de Next.js y en la API de NestJS: búsqueda de proveedores, flujos de contratación y pagos con Stripe.',
         'Lideré la configuración y administración de AWS: Amplify para los frontends, Elastic Beanstalk para la API, RDS para PostgreSQL y S3 para archivos.',
         'Eliminé datos de reseñas y geocodificación que no se usaban en las respuestas de búsqueda y corregí consultas N+1 a la base de datos.',
-        'Reduje las actualizaciones de React provocadas por el mapa y estabilicé las props de las tarjetas para que las tarjetas de proveedores que permanecían visibles no se volvieran a renderizar durante el arrastre medido.',
+        'Reduje las actualizaciones de React provocadas por el mapa y estabilicé las props de las tarjetas para que las de proveedores que seguían visibles no se volvieran a renderizar al arrastrar el mapa.',
       ],
       tech: ['Next.js', 'NestJS', 'PostgreSQL', 'Stripe', 'AWS'],
       url: '',
@@ -269,15 +269,15 @@ export const cvDataEs: CvData = {
       id: 'scene-hunters',
       name: 'Scene Hunters',
       tag: 'Full stack / Entretenimiento',
-      status: 'Trabajo para cliente',
+      status: 'Proyecto para cliente',
       description: 'Una escena. Dos películas. ¿Puedes nombrarlas?',
       detail:
-        'Un juego de adivinar películas a partir de escenas generadas con IA, con sistema de puntuación, tabla de los 20 mejores, pagos y un espacio de administración.',
-      role: 'Ingeniero full stack · Lideré la configuración y administración de AWS',
+        'Un juego de adivinar películas a partir de escenas generadas con IA, con sistema de puntuación, tabla de los 20 mejores, pagos y un panel de administración.',
+      role: 'Ingeniero full stack · Responsable de la configuración y administración de AWS',
       team: '2 ingenieros: yo en todo el stack y 1 ingeniero de frontend.',
       solution: [
         'Desarrollé la aplicación de Next.js: lógica del juego, puntuación, tabla de los 20 mejores y administración de contenido.',
-        'Integré compras con Stripe, persistencia en PostgreSQL y correo transaccional.',
+        'Integré compras con Stripe, persistencia en PostgreSQL y correos transaccionales.',
         'Lideré la configuración de AWS y la administración continua de la infraestructura, junto con el desarrollo full stack.',
       ],
       tech: ['Next.js', 'TypeScript', 'PostgreSQL', 'Stripe', 'AWS'],
@@ -293,7 +293,7 @@ export const cvDataEs: CvData = {
       detail:
         'Una interfaz web para un agente que corre en una microVM remota. Sigue su trabajo en tiempo real, retoma conversaciones y previsualiza o edita en tu navegador los artefactos que genera.',
       solution: [
-        'Conversaciones en streaming con actividad de herramientas visible y selección de modelo.',
+        'Conversaciones en streaming en las que ves qué herramientas usa el agente, con selección de modelo.',
         'Integración con WhatsApp: vincula tu cuenta e interactúa con el agente en grupos seleccionados, compartiendo el contexto de la conversación con el chat web.',
         'Un espacio de artefactos para editar y descargar código, documentos y apps HTML, con vista previa de documentos y HTML, y ediciones guardadas localmente en tu navegador.',
         'Interfaces en inglés y español, además de un demo público con límites de uso para invitados.',
@@ -383,7 +383,7 @@ export const cvDataEs: CvData = {
                 'InstaBox (instabox.sh): máquinas virtuales aisladas en la nube (microVMs) donde corre el agente.',
                 'EasyBits (easybits.cloud, México): almacenamiento de archivos y entornos sandbox que usa el agente.',
                 'Vercel y Google: alojamiento y analítica del sitio web.',
-                'DeepSeek (Hangzhou DeepSeek Artificial Intelligence Co., Ltd., China): puede usarse solo para el asistente de demostración pública de este sitio. Los datos de WhatsApp de clientes nunca se envían a DeepSeek.',
+                'DeepSeek (Hangzhou DeepSeek Artificial Intelligence Co., Ltd., China): se usa únicamente para el asistente de demostración pública de este sitio. Los datos de WhatsApp de clientes nunca se envían a DeepSeek.',
               ],
             },
             {
@@ -404,10 +404,10 @@ export const cvDataEs: CvData = {
           heading: '7. Tus derechos y eliminación de datos',
           blocks: [
             {
-              p: 'Puedes ejercer tus derechos de acceso, rectificación, cancelación u oposición (derechos ARCO), o revocar tu consentimiento, escribiendo a {email} con tu nombre, el número de teléfono o correo involucrado y tu solicitud. Responderé dentro de 20 días hábiles.',
+              p: 'Puedes ejercer tus derechos de acceso, rectificación, cancelación u oposición (derechos ARCO), o revocar tu consentimiento, escribiendo a {email} con tu nombre, el número de teléfono o correo involucrado y tu solicitud. Responderé en un plazo máximo de 20 días hábiles.',
             },
             {
-              p: 'Si eres cliente de un negocio que usa estos servicios, también puedes contactar directamente a ese negocio. Para eliminar datos de conversaciones de WhatsApp, envía la solicitud a {email}; se eliminarán de los sistemas activos dentro de 30 días (respaldos de proveedores dentro de 90 días) y recibirás una confirmación.',
+              p: 'Si eres cliente de un negocio que usa estos servicios, también puedes contactar directamente a ese negocio. Para eliminar datos de conversaciones de WhatsApp, envía la solicitud a {email}; se eliminarán de los sistemas activos en un plazo de 30 días (y de los respaldos de los proveedores en un plazo de 90 días) y recibirás una confirmación.',
             },
           ],
         },
@@ -434,7 +434,7 @@ export const cvDataEs: CvData = {
           heading: '1. Servicios',
           blocks: [
             {
-              p: 'Presto servicios de desarrollo de software, consultoría y agentes de IA. El servicio de agente de IA en WhatsApp se conecta a tu cuenta de WhatsApp Business mediante la plataforma oficial de WhatsApp Business para atender a tus clientes, administrar tu catálogo y darte reportes de tus datos, según lo acordado para tu cuenta.',
+              p: 'Presto servicios de desarrollo de software, consultoría y agentes de IA. El servicio de agente de IA en WhatsApp se conecta a tu cuenta de WhatsApp Business mediante la plataforma oficial de WhatsApp Business para atender a tus clientes, administrar tu catálogo y generar reportes con tus datos, según lo acordado para tu cuenta.',
             },
           ],
         },
@@ -444,7 +444,7 @@ export const cvDataEs: CvData = {
             {
               list: [
                 'Conectas tu propia cuenta de WhatsApp Business y tu número, y siguen siendo tuyos. Puedes desconectar el servicio en cualquier momento.',
-                'Debes cumplir los Términos del servicio de WhatsApp Business y las Políticas de WhatsApp Business y Comercio, incluido obtener el consentimiento (opt-in) de tus clientes antes de enviarles mensajes.',
+                'Debes cumplir los Términos del servicio de WhatsApp Business y las Políticas de WhatsApp Business y Comercio, lo que incluye obtener el consentimiento (opt-in) de tus clientes antes de enviarles mensajes.',
                 'Los cargos de conversaciones y plantillas de WhatsApp los cobra Meta al método de pago de tu cuenta de WhatsApp Business, por separado de mis honorarios.',
               ],
             },
@@ -462,7 +462,7 @@ export const cvDataEs: CvData = {
           heading: '4. Respuestas generadas por IA',
           blocks: [
             {
-              p: 'El agente de IA genera respuestas automáticamente a partir de tu información y puede equivocarse. Eres responsable de la información de tu negocio que proporcionas y de revisar cómo el agente representa a tu negocio; los temas delicados deben pasarse a una persona.',
+              p: 'El agente de IA genera respuestas automáticamente a partir de tu información y puede equivocarse. Eres responsable de la información de tu negocio que proporcionas y de revisar cómo el agente representa a tu negocio; los temas delicados deben canalizarse a una persona.',
             },
           ],
         },
@@ -486,14 +486,14 @@ export const cvDataEs: CvData = {
           heading: '7. Responsabilidad',
           blocks: [
             {
-              p: 'Los servicios se prestan con cuidado razonable, pero sin garantía de operación ininterrumpida, incluidas fallas de WhatsApp u otras plataformas de terceros. En la medida que la ley lo permita, mi responsabilidad total se limita a los honorarios que pagaste en los tres meses anteriores al reclamo.',
+              p: 'Los servicios se prestan con cuidado razonable, pero sin garantía de operación ininterrumpida, incluidas fallas de WhatsApp u otras plataformas de terceros. En la medida en que la ley lo permita, mi responsabilidad total se limita a los honorarios que pagaste en los tres meses anteriores al reclamo.',
             },
           ],
         },
         {
           heading: '8. Ley aplicable y contacto',
           blocks: [
-            { p: 'Estos términos se rigen por las leyes de México. Dudas: {email}, {address}.' },
+            { p: 'Estos términos se rigen por las leyes de México. Para cualquier duda: {email}, {address}.' },
           ],
         },
       ],
