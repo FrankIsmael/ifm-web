@@ -21,7 +21,7 @@ export const cvDataEs: CvData = {
       workWithMe: 'Trabaja conmigo',
       experience: 'Experiencia',
       work: 'Proyectos',
-      contact: 'Hablemos',
+      contact: 'Contacto',
       menu: 'Menú',
       close: 'Cerrar',
       openNav: 'Abrir navegación',

@@ -72,17 +72,6 @@ export function Nav({
         >
           {displayName}
         </a>
-        <button
-          ref={toggle}
-          className="menu-toggle"
-          type="button"
-          aria-expanded={open}
-          aria-controls="nav-links"
-          aria-label={open ? labels.closeNav : labels.openNav}
-          onClick={() => setOpen(!open)}
-        >
-          <span>{open ? labels.close : labels.menu}</span>
-        </button>
         <div id="nav-links" className={`nav-links${open ? ' is-open' : ''}`}>
           {links.map((link) => (
             <a
@@ -102,6 +91,9 @@ export function Nav({
           >
             {labels.contact}
           </a>
+        </div>
+        {/* Outside the collapsible menu so it stays visible on mobile. */}
+        <div className="nav-actions">
           <a
             className="lang-switch"
             href={localeHref(otherLang, path)}
@@ -117,6 +109,17 @@ export function Nav({
           >
             {labels.switchLabel}
           </a>
+          <button
+            ref={toggle}
+            className="menu-toggle"
+            type="button"
+            aria-expanded={open}
+            aria-controls="nav-links"
+            aria-label={open ? labels.closeNav : labels.openNav}
+            onClick={() => setOpen(!open)}
+          >
+            <span>{open ? labels.close : labels.menu}</span>
+          </button>
         </div>
       </nav>
     </header>

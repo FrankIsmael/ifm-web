@@ -9,7 +9,7 @@ export function Footer({ content, lang }: { content: CvData; lang: Locale }) {
       <div className="page-width">
         <span>
           © {new Date().getFullYear()} {business.legalName} ·{' '}
-          {business.shortLocation}
+          {business.address}
         </span>
         <a href={`mailto:${email}`}>{email}</a>
         <nav className="footer-links" aria-label="Footer">
