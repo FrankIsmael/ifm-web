@@ -82,18 +82,18 @@ export const cvData = {
   headlineAccent: 'From the API to AWS.',
   availability: 'Open to contract and full-time',
   subheadline:
-    'I build production web applications, APIs, and AWS infrastructure from Mexico — for contract projects and full-time teams.',
+    'I build web apps with React, Next.js, and NestJS, and set up the infrastructure they run on.',
   summary:
     'I take React, Next.js, and NestJS products to production on AWS: search, payments, maps, and the infrastructure that keeps them running. Recent work includes cutting a marketplace search from 382 database queries to 12.',
   aboutExtra:
-    'My path started in mechatronics at IPN. That curiosity about how things work still shapes how I build: understand the whole system, pay attention to the details, and make something useful.',
+    'My path started in mechatronics at IPN. That curiosity still shapes how I build: understand the whole system, pay attention to the details, and make something useful.',
   currentFocus:
     'Lately, I’m exploring AI agents and bringing AI-assisted workflows into my everyday development with Claude Code and Cursor.',
   ctaHeadline: 'Interested in',
   ctaAccent: 'working together?',
   ctaSubtext:
-    'I’m open to contract projects and full-time roles. Tell me about a product you need shipped, or a role you’re hiring for.',
-  experienceAside: 'Open to contract projects and full-time roles.',
+    'Tell me about a product you need shipped, or a role you’re hiring for.',
+  experienceAside: 'Backend first, then frontend, now the full stack.',
   workAside:
     'Contract delivery across marketplaces, payments, and AWS, plus selected side projects.',
   workWithMe: {
@@ -213,9 +213,9 @@ export const cvData = {
       location: 'Mexico City',
       period: 'Jun 2018 — Jan 2019',
       current: false,
-      summary: 'A foundation in backend engineering and enterprise systems.',
+      summary: 'Where my career started, on the backend.',
       description: [
-        'Developed backend services with Java and Spring Framework, contributing to enterprise system integrations and service development.',
+        'Developed Java and Spring Framework services and contributed to integrations between clients’ enterprise systems.',
       ],
       tech: ['Java', 'Spring', 'SQL'],
     },

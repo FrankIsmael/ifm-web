@@ -27,7 +27,7 @@ export function generateMetadata({ params }: Props): Metadata {
     title,
     description,
     icons: {
-      icon: '/icon.png?v=3',
+      icon: '/icon.svg',
     },
     alternates: {
       canonical: path,

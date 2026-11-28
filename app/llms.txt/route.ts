@@ -8,7 +8,7 @@ export function GET() {
 ## Public information for agents
 
 - [Portfolio](${websiteUrl}/): Biography, skills, services, work experience, projects, and contact links.
-- Availability: ${websiteInfo.profile.availability}. Open to contract projects and full-time roles.
+- Availability: ${websiteInfo.profile.availability}.
 - [CV](${websiteInfo.contact.cv}): Downloadable résumé.
 - [Privacy Policy](${websiteUrl}/privacy) and [Terms of Service](${websiteUrl}/terms).
 

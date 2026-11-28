@@ -82,19 +82,18 @@ export const cvDataEs: CvData = {
   headlineAccent: 'De la API a AWS.',
   availability: 'Disponible para proyectos por contrato y tiempo completo',
   subheadline:
-    'Desde México desarrollo aplicaciones web, APIs e infraestructura en AWS listas para producción, ya sea por proyecto o como parte de tu equipo de tiempo completo.',
+    'Desarrollo apps web con React, Next.js y NestJS, y configuro la infraestructura en la que corren.',
   summary:
     'Llevo productos en React, Next.js y NestJS a producción en AWS: búsqueda, pagos, mapas y la infraestructura que los mantiene funcionando. Hace poco reduje de 382 a 12 las consultas a la base de datos que hacía la búsqueda de un marketplace.',
   aboutExtra:
-    'Mi camino empezó en la ingeniería mecatrónica en el IPN. Esa curiosidad por saber cómo funcionan las cosas sigue marcando mi forma de trabajar: entender el sistema completo, cuidar los detalles y crear algo que sea útil.',
+    'Mi camino empezó en la ingeniería mecatrónica en el IPN. Esa curiosidad sigue marcando mi forma de trabajar: entender el sistema completo, cuidar los detalles y crear algo que sea útil.',
   currentFocus:
     'Últimamente he estado explorando agentes de IA e integrando flujos de trabajo asistidos por IA en mi día a día con Claude Code y Cursor.',
   ctaHeadline: '¿Te interesa que',
   ctaAccent: 'trabajemos juntos?',
   ctaSubtext:
-    'Estoy disponible para proyectos por contrato y puestos de tiempo completo. Cuéntame sobre el producto que necesitas lanzar o la vacante que quieres cubrir.',
-  experienceAside:
-    'Disponible para proyectos por contrato y puestos de tiempo completo.',
+    'Cuéntame sobre el producto que necesitas lanzar o la vacante que quieres cubrir.',
+  experienceAside: 'Primero backend, luego frontend, hoy todo el stack.',
   workAside:
     'Proyectos por contrato en marketplaces, pagos y AWS, además de algunos proyectos personales.',
   workWithMe: {
@@ -186,9 +185,9 @@ export const cvDataEs: CvData = {
       summary: 'Del primer endpoint de la API al despliegue en producción.',
       description: [
         'Desarrollo funcionalidades para sitios públicos, portales de proveedores y paneles de administración con Next.js, React y TypeScript, como formularios, dashboards, mapas y carga de archivos multimedia.',
-        'Desarrollo APIs en NestJS con Prisma, autenticación, tareas programadas, y modelado y migraciones de bases de datos PostgreSQL.',
+        'Construyo APIs en NestJS con Prisma, autenticación, tareas programadas, y modelado y migraciones de bases de datos PostgreSQL.',
         'Lideré la configuración de AWS y la administración continua de la infraestructura de Repose y Scene Hunters, a la vez que participaba en todo el stack.',
-        'Reduje de 382 a 12 las consultas a la base de datos de la búsqueda de Repose, y el tamaño de la respuesta en casi un 55% en pruebas de rendimiento.',
+        'Reduje de 382 a 12 las consultas a la base de datos de la búsqueda de Repose, y el tamaño de la respuesta en alrededor de un 55% en pruebas de rendimiento.',
       ],
       tech: ['Next.js', 'NestJS', 'PostgreSQL', 'AWS'],
     },
@@ -203,7 +202,7 @@ export const cvDataEs: CvData = {
       description: [
         'Desarrollé en React las pantallas de rastreo de paquetes, verificación de identidad, ayuda y actualización de direcciones.',
         'Conecté queries y subscriptions de GraphQL con Apollo para mostrar el estado y la ubicación de las entregas casi en tiempo real.',
-        'Desarrollé mapas interactivos y flujos de direcciones con Leaflet, además de componentes reutilizables y operaciones de GraphQL tipadas.',
+        'Creé mapas interactivos y flujos de direcciones con Leaflet, además de componentes reutilizables y operaciones de GraphQL tipadas.',
       ],
       tech: ['React', 'TypeScript', 'GraphQL', 'Leaflet'],
     },
@@ -214,9 +213,9 @@ export const cvDataEs: CvData = {
       location: 'Ciudad de México',
       period: 'Jun 2018 — Ene 2019',
       current: false,
-      summary: 'Mis bases en ingeniería backend y sistemas empresariales.',
+      summary: 'Donde empezó mi carrera, en el backend.',
       description: [
-        'Desarrollé servicios backend con Java y Spring Framework y participé en la integración de sistemas empresariales.',
+        'Desarrollé servicios con Java y Spring Framework y participé en integraciones entre sistemas empresariales de clientes.',
       ],
       tech: ['Java', 'Spring', 'SQL'],
     },
