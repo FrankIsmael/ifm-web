@@ -100,11 +100,22 @@ function blocks(source: string): ReactNode[] {
 
 const INLINE = /(`[^`]+`)|(\*\*[^*]+\*\*|__[^_]+__)|(\*[^*\s][^*]*\*|_[^_\s][^_]*_)|\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
 
+// `_` / `__` only mark emphasis at word boundaries, so snake_case and MAX_SAFE_INTEGER stay as written.
+function inWord(text: string, index: number, length: number) {
+  return text[index] === '_' && (/\w/.test(text[index - 1] ?? '') || /\w/.test(text[index + length] ?? ''));
+}
+
 function inline(text: string): ReactNode[] {
   const out: ReactNode[] = [];
+  const pattern = new RegExp(INLINE.source, 'g');
   let last = 0;
-  for (const m of Array.from(text.matchAll(INLINE))) {
-    const index = m.index ?? 0;
+  let m: RegExpExecArray | null;
+  while ((m = pattern.exec(text))) {
+    const index = m.index;
+    if (inWord(text, index, m[0].length)) {
+      pattern.lastIndex = index + 1;
+      continue;
+    }
     if (index > last) out.push(text.slice(last, index));
     const key = out.length;
     if (m[1]) out.push(<code key={key}>{m[1].slice(1, -1)}</code>);
